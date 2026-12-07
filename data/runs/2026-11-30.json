@@ -1,0 +1,320 @@
+{
+ "date": "2026-11-30",
+ "kind": "weekly (scheduled Monday run)",
+ "window": {
+  "news": "2026-11-23..2026-11-30",
+  "literature": "2026-11-16..2026-11-30"
+ },
+ "deep_mode": false,
+ "sources_checked": [
+  {
+   "id": "slas",
+   "method": "site-search",
+   "queries": [
+    "SLAS news November 2026"
+   ],
+   "candidates": 3,
+   "kept": 0
+  },
+  {
+   "id": "lrig",
+   "method": "site-search",
+   "queries": [
+    "ELRIG OR LRIG November 2026 lab automation"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "elrig",
+   "method": "site-search",
+   "queries": [
+    "ELRIG OR LRIG November 2026 lab automation"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "labautomation-io",
+   "method": "site-search",
+   "queries": [
+    "labautomation.io November 2026"
+   ],
+   "candidates": 3,
+   "kept": 0
+  },
+  {
+   "id": "pylabrobot",
+   "method": "feed",
+   "queries": [
+    "fetch_sources.py --weekly / --new (git-log)",
+    "git clone + code read of #1691, #1627, #1683, #1639"
+   ],
+   "candidates": 24,
+   "kept": 4
+  },
+  {
+   "id": "hamilton",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation launch November 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "tecan",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation launch November 2026",
+    "Tecan agentic AI Introspect NVIDIA announcement"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "agilent",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation launch November 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "beckman",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation launch November 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "slas-discovery",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery 2026 automated assay robotic article"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "slas-technology",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery 2026 automated assay robotic article"
+   ],
+   "candidates": 2,
+   "kept": 0
+  },
+  {
+   "id": "hardwarex",
+   "method": "site-search",
+   "queries": [
+    "HardwareX 2026 open-source laboratory automation liquid handling"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "pubmed",
+   "method": "site-search",
+   "queries": [
+    "pubmed 2026 automated high-throughput metabolic stability OR permeability OR plasma protein binding assay robotic liquid handler"
+   ],
+   "candidates": 2,
+   "kept": 0
+  },
+  {
+   "id": "research",
+   "method": "site-search",
+   "queries": [
+    "bioRxiv OR chemRxiv November 2026 self-driving laboratory liquid handling robot drug discovery preprint",
+    "arXiv 2611 Embodied AI for Scientific Discovery"
+   ],
+   "candidates": 2,
+   "kept": 0
+  },
+  {
+   "id": "trade-press",
+   "method": "site-search",
+   "queries": [
+    "lab automation news November 2026 (SelectScience, Technology Networks, Lab Manager, The Scientist, News-Medical, wires)",
+    "laboratory automation news announces week of November 23 2026",
+    "automated ADME DMPK high-throughput screening announcement November 2026"
+   ],
+   "candidates": 8,
+   "kept": 0
+  },
+  {
+   "id": "wires",
+   "method": "site-search",
+   "queries": [
+    "lab automation robotics announcement November 24-30 2026"
+   ],
+   "candidates": 2,
+   "kept": 0
+  },
+  {
+   "id": "linkedin",
+   "method": "site-search",
+   "queries": [
+    "Lila Sciences OR Periodic Labs OR Automata OR Biosero OR Opentrons OR Emerald Cloud Lab news late November 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "web",
+   "method": "site-search",
+   "queries": [
+    "self-driving lab autonomous laboratory startup launch November 2026",
+    "autonomous lab OR self-driving lab raises seed OR Series A November 2026 drug discovery robotics",
+    "Leash Bio raises $11M automated lab",
+    "MegaRobo raises funding November 2026",
+    "Evonik self-driving lab health care rollout 2026",
+    "Benchling Automation launch"
+   ],
+   "candidates": 7,
+   "kept": 0
+  }
+ ],
+ "fetch_failed": [
+  "labautomation-io",
+  "slas",
+  "lrig",
+  "elrig",
+  "hamilton",
+  "tecan",
+  "agilent",
+  "beckman",
+  "slas-discovery",
+  "slas-technology",
+  "hardwarex",
+  "pubmed"
+ ],
+ "rejected": [
+  {
+   "title": "MegaRobo raises ~$200M for AI-run lab experiments",
+   "url": "https://thenextweb.com/news/megarobo-200m-oman-investment-authority-ai-lab-experiments",
+   "source_id": "web",
+   "reason": "19 Nov, just outside window; missed last week"
+  },
+  {
+   "title": "Peak Analysis and Automation rebrands as AventaBio",
+   "url": "https://www.news-medical.net/news/20261117/Peak-Analysis-and-Automation-Rebrands-as-AventaBio-Expanding-Access-to-Adaptive-Lab-Automation-for-Life-Science-Organizations.aspx",
+   "source_id": "trade-press",
+   "reason": "17 Nov, outside window; missed last week"
+  },
+  {
+   "title": "Leash Biosciences raises $11M for automated data lab",
+   "url": "https://hitconsultant.net/2026/11/25/leash-biosciences-raises-11m-training-environments-scientific-ai",
+   "source_id": "web",
+   "reason": "in window but no primary source found; site blocked"
+  },
+  {
+   "title": "Evonik Self Driving Labs rolled out across Health Care",
+   "url": "https://elements.evonik.com/en/articles/OnlineOnly/self-driving-lab.html",
+   "source_id": "web",
+   "reason": "magazine feature; CPHI award was Oct; no new fact"
+  },
+  {
+   "title": "Lab Innovations 2026 record attendance",
+   "url": "https://www.news-medical.net/news/20261127/Records-broken-as-the-industry-comes-together-at-Lab-Innovations-2026.aspx",
+   "source_id": "trade-press",
+   "reason": "event recap of 4-5 Nov show"
+  },
+  {
+   "title": "Automated microbiology / IVD / AI-for-science market reports",
+   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411356/28124/en/global-automated-microbiology-market-to-reach-9-5-billion-by-2033-as-demand-for-rapid-diagnostics-accelerates.html",
+   "source_id": "wires",
+   "reason": "paid market-report releases, no news"
+  },
+  {
+   "title": "Sereact dual-arm returns handling for fashion",
+   "url": "https://globenewswire.com/news-release/2026/11/30/3411665/0/en/sereact-ms-direct-and-bestsecret-start-live-operations-of-nvidia-powered-dual-arm-returns-handling-program-for-fashion.html",
+   "source_id": "wires",
+   "reason": "logistics robotics, not lab"
+  },
+  {
+   "title": "ASRock RBK-100 Robotics-in-a-Box",
+   "url": "https://www.therobotreport.com/",
+   "source_id": "web",
+   "reason": "general robotics dev kit, not lab-specific"
+  },
+  {
+   "title": "OpenAI BioBasicsBench wet-lab benchmark",
+   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
+   "source_id": "web",
+   "reason": "6 Nov, outside 14-day window"
+  },
+  {
+   "title": "Embodied AI for Scientific Discovery review (arXiv 2611.04371)",
+   "url": "https://arxiv.org/pdf/2611.04371",
+   "source_id": "research",
+   "reason": "posting date unconfirmable; arXiv blocked"
+  },
+  {
+   "title": "Robotic safety in self-driving laboratories (SLAS Technology)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2472630326000774",
+   "source_id": "slas-technology",
+   "reason": "screened out twice before; online Aug"
+  },
+  {
+   "title": "Plasma protein binding method framework (J Pharm Sci, PMID 42309206)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42309206/",
+   "source_id": "pubmed",
+   "reason": "date unconfirmable (PubMed blocked); not automation-focused"
+  },
+  {
+   "title": "Automated scalable chemoproteomics workflow (PMID 42717654)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42717654/",
+   "source_id": "pubmed",
+   "reason": "could not open; date and details unconfirmed"
+  },
+  {
+   "title": "Tecan agentic AI in Introspect with NVIDIA",
+   "url": "https://www.tecan.com/customer-news/tecan-accelerates-data-driven-lab-journey-with-agentic-ai-developments-powered-by-nvidia-2412",
+   "source_id": "tecan",
+   "reason": "24 Jun 2026, outside window"
+  },
+  {
+   "title": "HighRes and Cenevo co-marketing partnership",
+   "url": "https://www.selectscience.net/article/highres-and-cenevo-announce-co-marketing-partnership-to-accelerate-the-agentic-connected-lab",
+   "source_id": "trade-press",
+   "reason": "Jul 2026, outside window"
+  },
+  {
+   "title": "Benchling Automation launch",
+   "url": "https://www.benchling.com/blog/benchling-automation-closing-the-lab-in-a-loop",
+   "source_id": "web",
+   "reason": "May 2026, outside window"
+  },
+  {
+   "title": "Foehn open-hardware scheduling hub (HardwareX)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2468067226000088",
+   "source_id": "hardwarex",
+   "reason": "Feb 2026, outside window"
+  },
+  {
+   "title": "SLAS San Diego meet-up / Technology Idea Exchange / NexusXp call",
+   "url": "https://www.slas.org/events-calendar/",
+   "source_id": "slas",
+   "reason": "event listings already screened"
+  },
+  {
+   "title": "labautomation.io job posts, cryo-tube engraving thread",
+   "url": "https://labautomation.io/c/job-postings/10",
+   "source_id": "labautomation-io",
+   "reason": "forum chatter, no news"
+  },
+  {
+   "title": "PyLabRobot Mantis arm fixes, tube carrier, nested tip racks guide",
+   "url": "https://github.com/PyLabRobot/pylabrobot/pull/1704",
+   "source_id": "pylabrobot",
+   "reason": "folded into roll-up LAN-20261130-01"
+  }
+ ],
+ "notes": "Thanksgiving week: no verified in-window news from any core or secondary source. Brief leans on PyLabRobot roll-up plus three code-read explainers. Also blocked for WebFetch: pubmed, arxiv, drugtargetreview, hitconsultant, elements.evonik.com. No ratings or scope requests to harvest."
+}
