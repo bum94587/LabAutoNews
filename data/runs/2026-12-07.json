@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-07",
+ "kind": "weekly (scheduled Monday run)",
+ "window": {
+  "news": "2026-11-30..2026-12-07",
+  "literature": "2026-11-23..2026-12-07"
+ },
+ "deep_mode": false,
+ "sources_checked": [
+  {
+   "id": "slas",
+   "method": "site-search",
+   "queries": [
+    "SLAS news December 2026"
+   ],
+   "candidates": 3,
+   "kept": 0
+  },
+  {
+   "id": "lrig",
+   "method": "site-search",
+   "queries": [
+    "ELRIG OR LRIG December 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "elrig",
+   "method": "site-search",
+   "queries": [
+    "ELRIG OR LRIG December 2026"
+   ],
+   "candidates": 2,
+   "kept": 0
+  },
+  {
+   "id": "labautomation-io",
+   "method": "site-search",
+   "queries": [
+    "labautomation.io December 2026"
+   ],
+   "candidates": 3,
+   "kept": 0
+  },
+  {
+   "id": "pylabrobot",
+   "method": "feed",
+   "queries": [
+    "fetch_sources.py --weekly / --new (git-log)",
+    "git clone + code read of #1688, #1689, #1709, #1708"
+   ],
+   "candidates": 5,
+   "kept": 2
+  },
+  {
+   "id": "hamilton",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026",
+    "Beckman Coulter OR Agilent OR Hamilton OR Opentrons OR Formulatrix automation launch news November December 2026"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "tecan",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026",
+    "Tecan NVIDIA OpenShell agentic lab automation",
+    "\"Tecan\" \"OpenShell\" December 1 2026 Fluent agents audit credentials"
+   ],
+   "candidates": 1,
+   "kept": 2
+  },
+  {
+   "id": "agilent",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "beckman",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "slas-discovery",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery article December 2026 automation"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "slas-technology",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery article December 2026 automation"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "hardwarex",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery article December 2026 automation"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "pubmed",
+   "method": "site-search",
+   "queries": [
+    "automated ADME DMPK assay high-throughput 2026 paper",
+    "automated metabolic stability OR permeability OR bioanalysis robot pubmed 2026 November December"
+   ],
+   "candidates": 6,
+   "kept": 0
+  },
+  {
+   "id": "research",
+   "method": "site-search",
+   "queries": [
+    "bioRxiv OR chemRxiv preprint self-driving laboratory robotic automation November 2026"
+   ],
+   "candidates": 4,
+   "kept": 0
+  },
+  {
+   "id": "trade-press",
+   "method": "site-search",
+   "queries": [
+    "lab automation news week December 1 2026 robotics liquid handling",
+    "self-driving lab drug discovery news this week ..."
+   ],
+   "candidates": 5,
+   "kept": 0
+  },
+  {
+   "id": "wires",
+   "method": "site-search",
+   "queries": [
+    "laboratory automation announces December 2026",
+    "Novo Nordisk Waltham $250 million AI robotics lab opens"
+   ],
+   "candidates": 3,
+   "kept": 2
+  },
+  {
+   "id": "web",
+   "method": "site-search",
+   "queries": [
+    "self-driving lab autonomous laboratory startup December 2026",
+    "autonomous lab OR self-driving lab raises funding seed series"
+   ],
+   "candidates": 6,
+   "kept": 0
+  }
+ ],
+ "fetch_failed": [
+  "labautomation-io",
+  "pylabrobot (forum feed; git-log worked)",
+  "slas",
+  "lrig",
+  "elrig",
+  "hamilton",
+  "tecan",
+  "agilent",
+  "beckman",
+  "slas-discovery",
+  "slas-technology",
+  "hardwarex",
+  "pubmed"
+ ],
+ "rejected": [
+  {
+   "title": "SLAS-ELRIG December Meet-Up, London (9 Dec)",
+   "url": "https://elrig.org/portfolio/slas-elrig-joint-meet-up-2026/",
+   "source_id": "elrig",
+   "reason": "event listing, no news; screened before"
+  },
+  {
+   "title": "SLAS Discovery special issue deadline 15 Dec",
+   "url": "https://www.slas.org/publications/call-for-papers/",
+   "source_id": "slas",
+   "reason": "call for papers, not news"
+  },
+  {
+   "title": "SLAS OMB comment / Sloan grant",
+   "url": "https://www.slas.org/news-highlights/news-center/2026-news-releases/",
+   "source_id": "slas",
+   "reason": "older 2026 releases, outside window"
+  },
+  {
+   "title": "Flexible lab automation in drug discovery (Technology Networks)",
+   "url": "https://www.technologynetworks.com/drug-discovery/articles/how-lab-automation-is-redefining-experimental-design-in-drug-discovery-418716",
+   "source_id": "trade-press",
+   "reason": "general feature, no new fact"
+  },
+  {
+   "title": "When AI directs lab experiments, who signs off on safety? (Lab Manager)",
+   "url": "https://www.labmanager.com/when-ai-directs-lab-experiments-who-signs-off-on-safety-36003",
+   "source_id": "trade-press",
+   "reason": "opinion piece; date unconfirmed"
+  },
+  {
+   "title": "Who is accountable when AI agents run lab robots? (Drug Discovery News)",
+   "url": "https://www.drugdiscoverynews.com/who-is-accountable-when-ai-agents-run-lab-robots-17707",
+   "source_id": "trade-press",
+   "reason": "commentary; date unconfirmed, page blocked"
+  },
+  {
+   "title": "Waters Andrew+ 12-channel pipetting",
+   "url": "https://www.labmanager.com/andrew-robot-native-12-channel-pipetting-comes-to-waters-lab-automation-platform-36107",
+   "source_id": "trade-press",
+   "reason": "14 Oct, outside window"
+  },
+  {
+   "title": "Danaher AI-powered autonomous lab at Abcam",
+   "url": "https://www.prnewswire.com/news-releases/danaher-accelerates-life-sciences-research-with-new-ai-powered-autonomous-lab-302900563.html",
+   "source_id": "wires",
+   "reason": "7 Oct, outside window"
+  },
+  {
+   "title": "Palomino Laboratories design centres; Agility business call",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416184/0/en/palomino-laboratories-announces-new-silicon-valley-and-bangalore-design-centers-to-accelerate-development-of-next-generation-ai-interconnect-technologies.html",
+   "source_id": "wires",
+   "reason": "chips / humanoid robots, not lab"
+  },
+  {
+   "title": "Atinary, ChemLex, Lila, Periodic, Autoscience funding",
+   "url": "https://www.prnewswire.com/news-releases/ai-for-science-startup-chemlex-raises-usd-45m-launching-self-driving-lab-for-drug-discovery-in-singapore-302634808.html",
+   "source_id": "web",
+   "reason": "2025-early 2026, outside window"
+  },
+  {
+   "title": "Acoustic ejection MS metabolic stability assay (J Pharm Anal, PMID 43022672)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43022672/",
+   "source_id": "pubmed",
+   "reason": "online May 2026, outside 14 days"
+  },
+  {
+   "title": "96-well Caco-2 automation platform (PMID 41468180)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41468180/",
+   "source_id": "pubmed",
+   "reason": "online Dec 2025, outside window"
+  },
+  {
+   "title": "MetaboFIMS automated metabolic screening (PMID 43124328)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43124328",
+   "source_id": "pubmed",
+   "reason": "clinical metabolomics, not lab automation for drug discovery"
+  },
+  {
+   "title": "Automated quenching/extraction for E. coli metabolomics (PMID 42975179)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42975179",
+   "source_id": "pubmed",
+   "reason": "date unconfirmed (PubMed blocked); microbial metabolomics"
+  },
+  {
+   "title": "ChemRxiv SDL preprints (RoboChem-Flex, Qubot, synthesis workflow)",
+   "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010111/v1",
+   "source_id": "research",
+   "reason": "posted May-Oct 2026, outside window"
+  },
+  {
+   "title": "labautomation.io jobs, repo-sync, plate-rotator threads",
+   "url": "https://labautomation.io/c/general/1",
+   "source_id": "labautomation-io",
+   "reason": "forum chatter, November"
+  },
+  {
+   "title": "Novo lab described as Ginkgo-built",
+   "url": "https://emergent.sh/news/novo-nordisk-opens-250m-autonomous-ai-lab",
+   "source_id": "web",
+   "reason": "single unsourced claim; left out of item"
+  }
+ ],
+ "notes": "Quiet week again. News: Tecan/NVIDIA OpenShell agent control, Novo Waltham autonomous lab, XtalPi credits (hold). Learning content: OpenShell code read (git clone of ai-openshell/openshell) and PyLabRobot Mantis carousel interlocks. WebFetch blocked this run for news-medical.net, prnewswire.com, developer.nvidia.com; crossref and eutils still blocked. No ratings or scope requests to harvest (myday master at 6e671e6)."
+}

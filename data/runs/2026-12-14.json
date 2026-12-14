@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-14",
+ "kind": "weekly (scheduled Monday run)",
+ "window": {
+  "news": "2026-12-07..2026-12-14",
+  "literature": "2026-11-30..2026-12-14"
+ },
+ "deep_mode": false,
+ "sources_checked": [
+  {
+   "id": "slas",
+   "method": "site-search",
+   "queries": [
+    "SLAS OR ELRIG news December 2026"
+   ],
+   "candidates": 2,
+   "kept": 0
+  },
+  {
+   "id": "lrig",
+   "method": "site-search",
+   "queries": [
+    "SLAS OR ELRIG news December 2026"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "elrig",
+   "method": "site-search",
+   "queries": [
+    "SLAS OR ELRIG news December 2026"
+   ],
+   "candidates": 2,
+   "kept": 0
+  },
+  {
+   "id": "labautomation-io",
+   "method": "site-search",
+   "queries": [
+    "SLAS OR ELRIG news December 2026 (labautomation.io in allowed_domains)"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "pylabrobot",
+   "method": "feed",
+   "queries": [
+    "fetch_sources.py --weekly / --new (git-log)",
+    "git clone + code read of #1717, #1710, #1476, #1759"
+   ],
+   "candidates": 21,
+   "kept": 3
+  },
+  {
+   "id": "hamilton",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "tecan",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "agilent",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "beckman",
+   "method": "site-search",
+   "queries": [
+    "Hamilton OR Tecan OR Beckman Coulter OR Agilent lab automation announces December 2026"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "slas-discovery",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery OR HardwareX automation article December 2026"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "slas-technology",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery OR HardwareX automation article December 2026"
+   ],
+   "candidates": 1,
+   "kept": 0
+  },
+  {
+   "id": "hardwarex",
+   "method": "site-search",
+   "queries": [
+    "SLAS Technology OR SLAS Discovery OR HardwareX automation article December 2026"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "pubmed",
+   "method": "site-search",
+   "queries": [
+    "automated ADME DMPK high-throughput robotic assay 2026 December"
+   ],
+   "candidates": 0,
+   "kept": 0
+  },
+  {
+   "id": "preprints",
+   "method": "site-search",
+   "queries": [
+    "self-driving laboratory preprint December 2026 drug discovery closed-loop",
+    "384-channel parallel kinetic analysis autonomous laboratory AI-designed binders bioRxiv"
+   ],
+   "candidates": 3,
+   "kept": 0
+  },
+  {
+   "id": "wires",
+   "method": "site-search",
+   "queries": [
+    "\"autonomous lab\" OR \"self-driving lab\" announces (PRN/BW/GNW/trade)",
+    "lab automation robotics drug discovery press release December 8-11 2026"
+   ],
+   "candidates": 4,
+   "kept": 0
+  },
+  {
+   "id": "trade-press",
+   "method": "site-search",
+   "queries": [
+    "lab automation launches robotic platform December 2026",
+    "lab automation news December 2026"
+   ],
+   "candidates": 5,
+   "kept": 0
+  },
+  {
+   "id": "web",
+   "method": "site-search",
+   "queries": [
+    "self-driving lab autonomous lab startup funding December 2026",
+    "Opentrons OR HighRes OR Automata OR Biosero OR Formulatrix OR SPT Labtech news December 2026",
+    "Lila Sciences OR Periodic Labs OR Medra OR Ginkgo autonomous lab December 2026"
+   ],
+   "candidates": 6,
+   "kept": 0
+  }
+ ],
+ "fetch_failed": [
+  "labautomation-io",
+  "pylabrobot (labautomation.io discourse only)",
+  "slas",
+  "lrig",
+  "elrig",
+  "hamilton",
+  "tecan",
+  "agilent",
+  "beckman",
+  "slas-discovery",
+  "slas-technology",
+  "hardwarex",
+  "pubmed",
+  "biorxiv.org (WebFetch)"
+ ],
+ "rejected": [
+  {
+   "title": "Tecan agentic control with NVIDIA OpenShell (BioProcess/Pharmaceutical Online reposts)",
+   "url": "https://www.pharmaceuticalonline.com/doc/tecan-advances-secure-agentic-control-of-lab-automation-with-nvidia-openshell-0001",
+   "source_id": "tecan",
+   "reason": "duplicate of LAN-20261207-01"
+  },
+  {
+   "title": "SLAS-ELRIG Meet-Up / London Bio-Innovation Week (7-11 Dec)",
+   "url": "https://elrig.org/leading-life-science-organisations-collaborate-for-second-london-bio-innovation-week/",
+   "source_id": "elrig",
+   "reason": "event listing, no news; screened before"
+  },
+  {
+   "title": "Lab Automation in Drug Discovery market report (TBRC via EIN Presswire, 10 Dec)",
+   "url": "https://www.einnews.com/pr_news/959995137/lab-automation-in-drug-discovery-market-report-details-key-segments-regional-developments-and-leading-competitors",
+   "source_id": "wires",
+   "reason": "paid market-report pitch, no news"
+  },
+  {
+   "title": "NVIDIA and Lilly co-innovation AI lab",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai",
+   "source_id": "web",
+   "reason": "date unclear (search said 1 Dec); outside 7-day window either way"
+  },
+  {
+   "title": "Lab Automation Funding Tracker (NewMarketPitch, updated 1 Dec)",
+   "url": "https://newmarketpitch.com/blogs/news/lab-automation-list-deals",
+   "source_id": "web",
+   "reason": "aggregator tracker, outside window, no primary news"
+  },
+  {
+   "title": "AI Agents for Biochemical Discovery review (ChemRxiv)",
+   "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012856/v1",
+   "source_id": "preprints",
+   "reason": "posted 26 Nov, outside 14 days"
+  },
+  {
+   "title": "Toward fully autonomous closed-loop molecular discovery (JAK, ChemRxiv)",
+   "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2026-q7xdt",
+   "source_id": "preprints",
+   "reason": "posted Jan 2026"
+  },
+  {
+   "title": "Carterra HT-SPR validation of AI-designed proteins (Technology Networks)",
+   "url": "https://www.technologynetworks.com/tn/product-news/ai-designed-proteins-pass-large-scale-lab-validation-415953",
+   "source_id": "trade-press",
+   "reason": "date unconfirmed; vendor PR, not in window"
+  },
+  {
+   "title": "Opentrons $40M raise (SiliconANGLE)",
+   "url": "https://siliconangle.com/2026/10/29/science-robotics-startup-opentrons-raises-40m-to-standardize-laboratory-automation/",
+   "source_id": "web",
+   "reason": "29 Oct, outside window"
+  },
+  {
+   "title": "Automata Series C, ChemLex, Atinary Boston, Chemspeed/SciY SDL, UniteLabs",
+   "url": "https://www.businesswire.com/news/home/20260129548625/en",
+   "source_id": "web",
+   "reason": "2025-early 2026, outside window"
+  },
+  {
+   "title": "PyLabRobot minor PRs (#1718 cw padding, #1706 lobind tubes, #1762 exports, #1628/#1728 docs, STAR default-speed refactors #1758/#1763/#1764)",
+   "url": "https://github.com/PyLabRobot/pylabrobot/pull/1764",
+   "source_id": "pylabrobot",
+   "reason": "folded into roll-up, not separate items"
+  }
+ ],
+ "notes": "No ratings or scope requests to apply (0 ratings harvested). Direct fetches blocked again (403 at proxy) for all vendor/organiser sites, crossref, PubMed and bioRxiv; covered by WebSearch. A quiet news week (London Bio-Innovation Week, no vendor automation releases found 7-14 Dec), so the brief leans on PyLabRobot code-read explainers (TADM, asyncio) per the run prompt. Verifier: 3 partial (corrections applied), preprint LAN-20261214-04 dropped as posted 28-29 Nov, before the 14-day window."
+}
